@@ -199,8 +199,8 @@ importers:
         specifier: ^6.1.2
         version: 6.1.2(babel-plugin-react-compiler@1.0.0)
       allure-playwright:
-        specifier: ^3.11.0
-        version: 3.11.0(@playwright/test@1.62.1)
+        specifier: ^3.16.0
+        version: 3.16.0(@playwright/test@1.62.1)
       autoprefixer:
         specifier: ^10.5.4
         version: 10.5.4(postcss@8.5.32)
@@ -3032,6 +3032,7 @@ packages:
   '@sentry/cli@2.58.6':
     resolution: {integrity: sha512-baBcNPLLfUi9WuL+Tpri9BFaAdvugZIKelC5X0tt0Zdy+K0K+PCVSrnNmwMWU/HyaF/SEv6b6UHnXIdqanBlcg==}
     engines: {node: '>= 10'}
+    deprecated: Use the sentry package instead.
     hasBin: true
 
   '@sentry/conventions@0.16.0':
@@ -4154,18 +4155,18 @@ packages:
   alien-signals@0.4.14:
     resolution: {integrity: sha512-itUAVzhczTmP2U5yX67xVpsbbOiquusbWVyA9N+sy6+r6YVbFkahXvNCeEPWEOMhwDYwbVbGHFkVL03N9I5g+Q==}
 
-  allure-js-commons@3.11.0:
-    resolution: {integrity: sha512-dYThkDhru7u7sgwhxRoE9uaxffFXcwnL2+zE0CnmgGebvFmCP8yAZieCHc44MRathtXt44xym9UuVaKSaaJfzw==}
+  allure-js-commons@3.16.0:
+    resolution: {integrity: sha512-lnH+PBoz8CadNrgkQWGnz4h758kLbSg2q/rqtb1tx79BblScKiTXSXji7jr0aJzDg1sMwYM4QKfskba8Q2g7iQ==}
     peerDependencies:
-      allure-playwright: 3.11.0
+      allure-playwright: 3.16.0
     peerDependenciesMeta:
       allure-playwright:
         optional: true
 
-  allure-playwright@3.11.0:
-    resolution: {integrity: sha512-o+yWq1gJo7TNuMV6eun7SOuJh6nHG3YXmu+ZVhKf6vJQCbczf3jAik0ob8rBO8JOqU+C/oJZfIiQVdp5j/Dosg==}
+  allure-playwright@3.16.0:
+    resolution: {integrity: sha512-a7NOcWdqMTmJhX3HzsQhNca5eZMlYMMlvzA7P96UbJxtFAgvifSq4S8UXQdmMACBSuVXu/0NgemcpG8AjU5KXQ==}
     peerDependencies:
-      '@playwright/test': '>=1.53.0'
+      '@playwright/test': '>=1.62.0'
 
   ansi-regex@5.0.1:
     resolution: {integrity: sha512-quJQXlTSUGL2LH9SUXo8VwsY4soanhgo6LNSm84E1LBcE8s3O0wpdiRzyR9z/ZZJMlMWv37qOOb9pdJlMUEKFQ==}
@@ -11582,16 +11583,16 @@ snapshots:
 
   alien-signals@0.4.14: {}
 
-  allure-js-commons@3.11.0(allure-playwright@3.11.0(@playwright/test@1.62.1)):
+  allure-js-commons@3.16.0(allure-playwright@3.16.0(@playwright/test@1.62.1)):
     dependencies:
       md5: 2.3.0
     optionalDependencies:
-      allure-playwright: 3.11.0(@playwright/test@1.62.1)
+      allure-playwright: 3.16.0(@playwright/test@1.62.1)
 
-  allure-playwright@3.11.0(@playwright/test@1.62.1):
+  allure-playwright@3.16.0(@playwright/test@1.62.1):
     dependencies:
       '@playwright/test': 1.62.1
-      allure-js-commons: 3.11.0(allure-playwright@3.11.0(@playwright/test@1.62.1))
+      allure-js-commons: 3.16.0(allure-playwright@3.16.0(@playwright/test@1.62.1))
 
   ansi-regex@5.0.1: {}
 
