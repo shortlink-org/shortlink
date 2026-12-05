@@ -12,8 +12,8 @@ importers:
         specifier: ~55.0.27
         version: 55.0.27(expo@55.0.32)(typescript@6.0.3)
       '@react-navigation/native-stack':
-        specifier: ^7.18.10
-        version: 7.18.10(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-screens@4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^7.21.1
+        version: 7.21.1(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-screens@4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       expo:
         specifier: ^55.0.32
         version: 55.0.32(@babel/core@7.29.7)(@expo/dom-webview@55.0.3)(react-dom@19.2.5(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)(typescript@6.0.3)
@@ -2682,11 +2682,11 @@ packages:
     peerDependencies:
       react: '>= 18.2.0'
 
-  '@react-navigation/elements@2.9.40':
-    resolution: {integrity: sha512-x2fCMVKU23YeQvHSCFq2mVRYAbHqYNqb8kfWSEfIQ+XUX7dBXWd93/pr0w5jLjALDHDxQUaJKh4mIqr8q3zAwQ==}
+  '@react-navigation/elements@2.9.46':
+    resolution: {integrity: sha512-jRu3EnJDesK2cAB7Sd02825ZwRL3tgG7FLBWG7hpPdxTAopu2aAMK7omPBgWuaGdp37eFusJGwTy6E6j6msWcw==}
     peerDependencies:
       '@react-native-masked-view/masked-view': '>= 0.2.0'
-      '@react-navigation/native': ^7.3.18
+      '@react-navigation/native': ^7.5.2
       react: '>= 18.2.0'
       react-native: '*'
       react-native-safe-area-context: '>= 4.0.0'
@@ -2694,10 +2694,10 @@ packages:
       '@react-native-masked-view/masked-view':
         optional: true
 
-  '@react-navigation/native-stack@7.18.10':
-    resolution: {integrity: sha512-dWH6bLHxdPslMmNCPi8doythC9gtavvh9LK8F0HIQLuYE5A2GOk1u6mrvnYrqyJBfsXa6gA8O0Zr6XGywynDnA==}
+  '@react-navigation/native-stack@7.21.1':
+    resolution: {integrity: sha512-wb45+tWtveeogDh/372FuwP9S81VYc8HlaV3IJefQzWRcMFWpU65tPniaafiQ3yyfO94FJYtRydtRVYriLU05w==}
     peerDependencies:
-      '@react-navigation/native': ^7.3.18
+      '@react-navigation/native': ^7.5.2
       react: '>= 18.2.0'
       react-native: '*'
       react-native-safe-area-context: '>= 4.0.0'
@@ -9229,6 +9229,11 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
+  use-sync-external-store@1.7.0:
+    resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
+    peerDependencies:
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+
   utf8-byte-length@1.0.5:
     resolution: {integrity: sha512-Xn0w3MtiQ6zoz2vFyUVruaCL53O/DwUvkEeOvj+uulMm0BkUGYWmBYVyElqZaSLhY6ZD0ulfU3aBra2aVT4xfA==}
 
@@ -14442,7 +14447,7 @@ snapshots:
       use-latest-callback: 0.2.6(react@19.2.5)
       use-sync-external-store: 1.6.0(react@19.2.5)
 
-  '@react-navigation/elements@2.9.40(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@react-navigation/elements@2.9.46(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
       '@react-navigation/native': 7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       color: 4.2.3
@@ -14450,11 +14455,11 @@ snapshots:
       react-native: 0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5)
       react-native-safe-area-context: 5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       use-latest-callback: 0.2.6(react@19.2.5)
-      use-sync-external-store: 1.6.0(react@19.2.5)
+      use-sync-external-store: 1.7.0(react@19.2.5)
 
-  '@react-navigation/native-stack@7.18.10(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-screens@4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
+  '@react-navigation/native-stack@7.21.1(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-screens@4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)':
     dependencies:
-      '@react-navigation/elements': 2.9.40(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      '@react-navigation/elements': 2.9.46(@react-navigation/native@7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native-safe-area-context@5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       '@react-navigation/native': 7.1.17(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       color: 4.2.3
       react: 19.2.5
@@ -14462,7 +14467,6 @@ snapshots:
       react-native-safe-area-context: 5.9.1(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       react-native-screens: 4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       sf-symbols-typescript: 2.2.0
-      warn-once: 0.1.1
     transitivePeerDependencies:
       - '@react-native-masked-view/masked-view'
 
@@ -22449,6 +22453,10 @@ snapshots:
       react: 19.2.5
 
   use-sync-external-store@1.6.0(react@19.2.5):
+    dependencies:
+      react: 19.2.5
+
+  use-sync-external-store@1.7.0(react@19.2.5):
     dependencies:
       react: 19.2.5
 
