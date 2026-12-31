@@ -45,11 +45,11 @@ importers:
         specifier: ^4.27.0
         version: 4.27.0(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       react-native-svg:
-        specifier: ^15.15.5
-        version: 15.15.5(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+        specifier: ^15.16.2
+        version: 15.16.2(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
       react-native-svg-transformer:
         specifier: ^1.5.3
-        version: 1.5.3(react-native-svg@15.15.5(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(typescript@6.0.3)
+        version: 1.5.3(react-native-svg@15.16.2(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(typescript@6.0.3)
       react-native-web:
         specifier: ~0.21.2
         version: 0.21.2(encoding@0.1.13)(react-dom@19.2.5(react@19.2.5))(react@19.2.5)
@@ -5539,6 +5539,7 @@ packages:
 
   fontfaceobserver@2.3.0:
     resolution: {integrity: sha512-6FPvD/IVyT4ZlNe7Wcn5Fb/4ChigpucKYSvD6a+0iMoLn2inpo711eyIcKjmDtE5XNcgAkSH9uN/nfAeZzHEfg==}
+    deprecated: No longer maintained. All modern browsers support the CSS Font Loading API (document.fonts and FontFace); use that instead.
 
   for-each@0.3.5:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
@@ -5685,6 +5686,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@6.0.4:
     resolution: {integrity: sha512-MKZeRNyYZAVVVG1oZeLaWie1uweH40m9AZwIwxyPbTSX4hHrVYSzLg0Ro5Z5R7XKkIX+Cc6oD1rqeDJnwsB8/A==}
@@ -8012,8 +8014,8 @@ packages:
       react-native: '>=0.59.0'
       react-native-svg: '>=12.0.0'
 
-  react-native-svg@15.15.5:
-    resolution: {integrity: sha512-L4go5jA+GWutdJ/JucuN20cjAbMg1HmMtAP+wZ+3JLCf6Jd0bhXQHxciRP/AQm/FlrIEZwkMcHNZP+FXAiic0w==}
+  react-native-svg@15.16.2:
+    resolution: {integrity: sha512-rmTypF/Sdmy71MUUdKLgwSe2YgjWHbSLmM1+r1/QY24zpwVI5NMrbljs27zmXyy+tYAMtq6VnUuNwmnjNF71Tw==}
     peerDependencies:
       react: '*'
       react-native: '*'
@@ -21031,19 +21033,19 @@ snapshots:
       react-native: 0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5)
       warn-once: 0.1.1
 
-  react-native-svg-transformer@1.5.3(react-native-svg@15.15.5(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(typescript@6.0.3):
+  react-native-svg-transformer@1.5.3(react-native-svg@15.16.2(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5))(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(typescript@6.0.3):
     dependencies:
       '@svgr/core': 8.1.0(typescript@6.0.3)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(typescript@6.0.3))
       '@svgr/plugin-svgo': 8.1.0(@svgr/core@8.1.0(typescript@6.0.3))(typescript@6.0.3)
       path-dirname: 1.0.2
       react-native: 0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5)
-      react-native-svg: 15.15.5(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
+      react-native-svg: 15.16.2(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  react-native-svg@15.15.5(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5):
+  react-native-svg@15.16.2(react-native@0.87.1(@babel/core@7.29.7)(@types/react@19.2.14)(react@19.2.5))(react@19.2.5):
     dependencies:
       css-select: 5.2.2
       css-tree: 1.1.3
